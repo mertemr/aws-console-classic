@@ -17,7 +17,7 @@ A small userscript that brings back the classic AWS Management Console look: the
 
 | New "one theme" console | With AWS Console Classic |
 | --- | --- |
-| ![AWS Console with the new one-theme design](docs/before.jpg) | ![AWS Console restored to the classic look](docs/after.jpg) |
+| ![AWS Console with the new one-theme design](docs/before.png) | ![AWS Console restored to the classic look](docs/after.png) |
 
 ## Why
 
@@ -45,6 +45,23 @@ Prefer a file? Download the `.user.js` or the zip from the [latest release](http
 Installed copies update automatically: the script declares `@updateURL`, and Tampermonkey checks it on its normal schedule (or run **Utilities → Check for userscript updates**).
 
 A [scheduled GitHub Action](.github/workflows/sync-tokens.yml) checks the upstream Cloudscape design tokens every week. When they change, it rebuilds the script, bumps the version and publishes a release, with no manual step in between.
+
+## Just for fun
+
+<details>
+<summary><b>Nyan theme</b>: a starfield, rainbows and a flying pixel cat</summary>
+
+<br>
+
+![AWS Console with the nyan theme](docs/nyan.png)
+
+A separate, just-for-fun userscript: starfield background, a rainbow stripe under the top bar, rainbow primary buttons, and a pixel cat with a rainbow trail flying along the bottom. The ♪ button in the bottom-right corner toggles an 8-bit music loop. The cat sprite and the music are original, made for this script, with no image or audio files.
+
+Want a different soundtrack? Right-click the ♪ button and pick any audio file you have. It is kept in Tampermonkey's storage in your browser, plays in every console region and is never uploaded. Alt+click the button to go back to the built-in tune.
+
+Click **[Install the nyan theme](https://raw.githubusercontent.com/mertemr/aws-console-classic/main/aws-console-nyan.user.js)**. It works alone or together with the classic script. It switches the console to dark mode so text stays readable over the stars. Animations turn off when your system has "reduce motion" on.
+
+</details>
 
 ## How it works
 
